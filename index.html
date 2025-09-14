@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Login -->
+  <div id="loginBox" class="card">
+    <h2>🔐 Enter Access Code</h2>
+    <input type="password" id="accessCode" placeholder="Enter code">
+    <button onclick="checkCode()">Enter</button>
+    <p id="errorMsg" class="error">Wrong code!</p>
+  </div>
+
+  <!-- Chat -->
+  <div id="chatBox" class="card">
+    <h2>💬 Simple Chat</h2>
+    <div id="messages"></div>
+
+    <div class="inputBox">
+      <input type="text" id="messageInput" placeholder="Type a message">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
